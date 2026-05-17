@@ -1,0 +1,34 @@
+tests:
+  - name: User Authentication
+    description: Create a user authentication function that validates email and password format
+    language: python
+    framework: pytest
+    input:
+      email: user@example.com
+      password: SecurePass123!
+      min_password_length: 8
+    expected:
+      is_valid: true
+      error_message: null
+  
+  - name: Email Validator
+    description: Create an email validator that checks for valid email format
+    language: python
+    framework: pytest
+    input:
+      email: test@example.com
+    expected:
+      is_valid: true
+  
+  - name: Calculate Discount
+    description: Create a discount calculator that applies percentage discount and tax
+    language: python
+    framework: pytest
+    input:
+      original_price: 100
+      discount_percent: 20
+      tax_percent: 10
+    expected:
+      final_price: 88.0
+      discount_amount: 20
+      tax_amount: 8

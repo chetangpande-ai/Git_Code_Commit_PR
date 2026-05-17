@@ -1,0 +1,18 @@
+# Playwright test requirements
+
+# Core testing
+pytest==7.4.3
+pytest-asyncio==0.23.3
+pytest-xdist==3.5.0
+pytest-timeout==2.2.0
+
+# Playwright
+playwright==1.45.0
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.31.0
+
+# Reporting (optional)
+pytest-html==4.1.1
+pytest-json-report==1.5.0

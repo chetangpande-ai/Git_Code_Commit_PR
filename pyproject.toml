@@ -1,0 +1,16 @@
+[project]
+name = "code-gen-agent"
+version = "0.1.0"
+description = "AI Agent for generating code from test scenarios and committing to GitHub with PRs"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.1.0",
+    "langchain-groq>=0.1.0",
+    "langgraph>=0.1.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+    "gitpython>=3.1.0",
+    "requests>=2.31.0",
+    "pygithub>=2.1.0",
+]

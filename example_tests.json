@@ -1,0 +1,35 @@
+{
+  "tests": [
+    {
+      "name": "String Manipulation",
+      "description": "Create a string manipulation utility that reverses and capitalizes strings",
+      "language": "python",
+      "framework": "pytest",
+      "input": {
+        "text": "hello world",
+        "operation": "reverse_capitalize"
+      },
+      "expected": {
+        "result": "DLROW OLLEH",
+        "length": 11
+      }
+    },
+    {
+      "name": "Data Sorting",
+      "description": "Create a sorting function that sorts a list of dictionaries by multiple keys",
+      "language": "python",
+      "framework": "pytest",
+      "input": {
+        "data": [
+          {"name": "Alice", "age": 30},
+          {"name": "Bob", "age": 25}
+        ],
+        "sort_by": ["age"]
+      },
+      "expected": {
+        "is_sorted": true,
+        "first_item": {"name": "Bob", "age": 25}
+      }
+    }
+  ]
+}
